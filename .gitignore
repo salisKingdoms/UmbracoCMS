@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET build output
+**/bin/
+**/obj/
+
+# ASP.NET / local development
+**/appsettings.Development.json
+
+# Local databases
+**/*.db
+**/*.db-shm
+**/*.db-wal
+
+# Logs
+**/*.log
+
+# OS files
+.DS_Store
+Thumbs.db
