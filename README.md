@@ -4,6 +4,9 @@ A small portfolio project I built to learn and practice **Umbraco CMS with ASP.N
 
 The project shows how Umbraco can be used for website content while product data is managed by a separate REST API.
 
+<img width="959" alt="image" src="https://github.com/user-attachments/assets/59518e96-7fbb-4e04-9d64-bf0fb51d2e49">
+
+
 ---
 
 ## 🏗️ Architecture
